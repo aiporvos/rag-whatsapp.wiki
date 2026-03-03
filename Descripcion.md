@@ -21,6 +21,8 @@ El sistema se divide en dos flujos principales interconectados:
 
 <img width="1165" height="655" alt="image" src="https://github.com/user-attachments/assets/9c675b5d-d837-4acc-9b61-974a0fb2755c" />
 
+<img width="1281" height="738" alt="image" src="https://github.com/user-attachments/assets/39830607-2237-49e6-8a29-1b4d0ba6984f" />
+
 
 ---
 

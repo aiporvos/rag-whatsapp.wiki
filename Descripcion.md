@@ -11,6 +11,17 @@ El sistema se divide en dos flujos principales interconectados:
 1.  **1-[Agente-Abogado]-Asistente-Whatsapp**: El "cerebro" central. Gestiona la entrada de mensajes, el razonamiento del agente y la ejecución de herramientas.
 2.  **2-[Agente-Abogado]-RAG**: El "motor de conocimiento". Procesa documentos jurídicos y permite al agente buscar información precisa mediante búsqueda vectorial.
 
+<img width="1436" height="298" alt="image" src="https://github.com/user-attachments/assets/74166b0d-a4e6-4a38-8d0b-7b844f2c4e60" />
+
+<img width="1610" height="635" alt="image" src="https://github.com/user-attachments/assets/a20969a7-e4eb-413a-8b5f-98ec58c0b9a9" />
+
+<img width="1325" height="692" alt="image" src="https://github.com/user-attachments/assets/f95f919d-2d56-400f-bbb7-51b7ee9ebae5" />
+
+<img width="1214" height="652" alt="image" src="https://github.com/user-attachments/assets/147468cf-760e-4577-a591-22ae318fb03e" />
+
+<img width="1165" height="655" alt="image" src="https://github.com/user-attachments/assets/9c675b5d-d837-4acc-9b61-974a0fb2755c" />
+
+
 ---
 
 ## 📱 Flujo 1: Asistente WhatsApp (Orquestador Central)
